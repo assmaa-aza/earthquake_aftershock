@@ -1,0 +1,13 @@
+event_id,event_time,place,latitude,longitude,depth_km,magnitude,magnitude_class,count_1h,count_24h,count_7d,probability_24h,risk_level,label,model_version,data_source,updated_at
+demo_01,2026-12-17T05:05:00Z,DEMO - Japon,38.3,142.4,35.0,5.8,Moderate,2,9,21,0.82,Élevé,,demo,demo,2026-12-17T07:05:00Z
+demo_02,2026-12-16T23:05:00Z,DEMO - Chili,-30.1,-71.6,40.0,4.6,Light,0,2,5,0.41,Modéré,,demo,demo,2026-12-17T07:05:00Z
+demo_03,2026-12-16T16:05:00Z,DEMO - Maroc,31.1,-8.4,12.0,4.2,Light,0,0,1,0.14,Faible,,demo,demo,2026-12-17T07:05:00Z
+demo_04,2026-12-16T01:05:00Z,DEMO - Indonésie,-2.5,128.9,60.0,5.1,Moderate,1,4,12,0.55,Modéré,1,demo,demo,2026-12-17T07:05:00Z
+demo_05,2026-12-15T03:05:00Z,DEMO - Alaska,54.8,-160.2,25.0,4.9,Light,1,6,18,0.66,Élevé,1,demo,demo,2026-12-17T07:05:00Z
+demo_06,2026-12-14T04:05:00Z,DEMO - Turquie,38.0,37.2,10.0,6.3,Strong,3,14,30,0.91,Élevé,1,demo,demo,2026-12-17T07:05:00Z
+demo_07,2026-12-13T03:05:00Z,DEMO - Mexique,16.2,-98.0,20.0,4.4,Light,0,1,3,0.27,Faible,0,demo,demo,2026-12-17T07:05:00Z
+demo_08,2026-12-11T11:05:00Z,DEMO - Grèce,36.5,25.6,8.0,4.1,Light,0,3,16,0.58,Modéré,0,demo,demo,2026-12-17T07:05:00Z
+demo_09,2026-12-08T23:05:00Z,DEMO - Tonga,-20.4,-174.1,110.0,5.4,Moderate,0,1,4,0.22,Faible,0,demo,demo,2026-12-17T07:05:00Z
+demo_10,2026-12-05T05:05:00Z,DEMO - Népal,28.2,84.7,15.0,4.7,Light,0,0,2,0.19,Faible,0,demo,demo,2026-12-17T07:05:00Z
+demo_11,2026-11-30T15:05:00Z,DEMO - Nouvelle-Zélande,-38.0,177.8,30.0,5.0,Moderate,0,2,7,0.38,Modéré,1,demo,demo,2026-12-17T07:05:00Z
+demo_12,2026-11-24T09:05:00Z,DEMO - Pérou,-15.6,-74.6,45.0,7.1,Major,1,5,8,0.73,Élevé,1,demo,demo,2026-12-17T07:05:00Z
