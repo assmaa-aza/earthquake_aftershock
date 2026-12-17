@@ -1,0 +1,15 @@
+name: earthquake
+version: "1.0.0"
+config-version: 2
+profile: earthquake
+
+model-paths: ["models"]
+test-paths: ["tests"]
+macro-paths: ["macros"]
+
+models:
+  earthquake:
+    staging:
+      +materialized: view
+    marts:
+      +materialized: table

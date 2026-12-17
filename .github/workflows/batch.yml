@@ -1,0 +1,28 @@
+name: earthquake-batch
+on:
+  schedule:
+    - cron: "0 3 * * *"   # tous les jours à 03:00 UTC
+  workflow_dispatch:
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    env:
+      SNOWFLAKE_ACCOUNT: ${{ secrets.SNOWFLAKE_ACCOUNT }}
+      SNOWFLAKE_USER: ${{ secrets.SNOWFLAKE_USER }}
+      SNOWFLAKE_PASSWORD: ${{ secrets.SNOWFLAKE_PASSWORD }}
+      SNOWFLAKE_ROLE: EARTHQUAKE_ROLE
+      SNOWFLAKE_WAREHOUSE: EARTHQUAKE_WH
+      SNOWFLAKE_DATABASE: EARTHQUAKE_DB
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Ingestion (dlt)
+        run: python src/pipeline.py
+      - name: Transformations (dbt)
+        working-directory: dbt_earthquake
+        run: dbt build --profiles-dir .

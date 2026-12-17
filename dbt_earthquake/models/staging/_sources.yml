@@ -1,0 +1,12 @@
+version: 2
+
+sources:
+  - name: usgs
+    database: "{{ env_var('SNOWFLAKE_DATABASE', 'EARTHQUAKE_DB') }}"
+    schema: RAW_USGS
+    tables:
+      - name: earthquakes
+        description: "Événements sismiques bruts USGS chargés par dlt (merge sur id)."
+        columns:
+          - name: id
+            data_tests: [not_null, unique]

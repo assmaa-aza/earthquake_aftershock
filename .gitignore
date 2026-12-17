@@ -1,0 +1,16 @@
+.venv/
+.env
+__pycache__/
+*.pyc
+.dlt/secrets.toml
+dbt_earthquake/target/
+dbt_earthquake/dbt_packages/
+dbt_earthquake/logs/
+logs/
+.ipynb_checkpoints/
+*.env
+.user.yml
+dbt_packages/
+target/
+logs/
+models/*.pkl
